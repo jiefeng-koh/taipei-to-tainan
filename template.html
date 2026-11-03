@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taipei, Kaohsiung, Tainan — 4–13 December 2026</title>
+<meta name="description" content="Ten days in Taiwan, day by day: where to go, what to eat and how to get there.">
+<meta property="og:title" content="Taipei, Kaohsiung, Tainan">
+<meta property="og:description" content="Ten days in Taiwan, 4–13 December 2026.">
+<meta name="theme-color" content="#1D3A4A">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23B3302A'/><text x='32' y='46' font-size='38' text-anchor='middle' fill='white' font-family='serif'>台</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Layout: a field guide you open on the day. Sticky day picker, then one card per day: photos, a timed plan with map buttons, and a "nearby & plan B" box. */
+:root{
+  --bg:#EDF1EC; --surface:#F8FAF7; --ink:#1D2B3A; --muted:#56636C;
+  --cinnabar:#B3302A; --gold:#C38F22; --jade:#4F8373; --line:#CAD5CE;
+  --sky:#D9E5E3; --sky2:#F3E3C4; --sea:#7FA9B8; --sand:#E7DCC4; --plum:#8B6BB1;
+  --shadow:0 1px 2px rgba(29,43,58,.06),0 8px 24px rgba(29,43,58,.08);
+  --display:"Marcellus","Palatino Linotype",Palatino,Georgia,serif;
+  --body:"Nunito Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --han:"Noto Serif TC","Songti TC","PingFang TC","SimSun",serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131B21; --surface:#1A242B; --ink:#E4EBE7; --muted:#9BA8A4;
+    --cinnabar:#E2594E; --gold:#E2B552; --jade:#7DB0A0; --line:#2C3A42;
+    --sky:#1F2F38; --sky2:#3A3226; --sea:#35596A; --sand:#4A4337; --plum:#B39AD6;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131B21; --surface:#1A242B; --ink:#E4EBE7; --muted:#9BA8A4;
+  --cinnabar:#E2594E; --gold:#E2B552; --jade:#7DB0A0; --line:#2C3A42;
+  --sky:#1F2F38; --sky2:#3A3226; --sea:#35596A; --sand:#4A4337; --plum:#B39AD6;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 88px);scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cinnabar);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+@media (max-width:520px){.wrap{padding:0 16px}}
+h1,h2,h3,h4{font-family:var(--display);font-weight:400;line-height:1.2;margin:0}
+.zh{font-family:var(--han);font-weight:600}
+
+/* photos */
+.ph{margin:0;position:relative;min-width:0}
+.ph a{display:block;overflow:hidden;border-radius:14px;background:var(--sky);cursor:zoom-in}
+.ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.ph figcaption{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.4}
+
+/* hero */
+.hero{position:relative;min-height:min(78svh,720px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#2b3a2f}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,22,.35) 0%,rgba(10,16,22,0) 30%,rgba(10,16,22,.2) 55%,rgba(10,16,22,.82) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:80px;padding-bottom:48px}
+.hero .dates{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:0 0 16px;padding:6px 12px;border:1px solid rgba(255,255,255,.5);border-radius:30px}
+.hero h1{font-size:clamp(40px,8vw,96px);letter-spacing:-.01em;max-width:12ch;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero p.lede{font-size:clamp(17px,2vw,21px);max-width:44ch;margin:16px 0 0;opacity:.92}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 15px/1 var(--body);padding:13px 18px;border-radius:30px;border:0;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--cinnabar);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.hero .credit{position:absolute;right:14px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:1;font-size:11px;opacity:.7}
+
+/* day picker */
+.picker{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.picker .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:9px;padding-bottom:9px}
+.picker .wrap::-webkit-scrollbar{display:none}
+.picker a{flex:none;display:flex;flex-direction:column;align-items:center;min-width:52px;text-decoration:none;padding:5px 8px 6px;border-radius:12px;border:1px solid var(--line);background:var(--surface);line-height:1.15}
+.picker a b{font-family:var(--display);font-weight:400;font-size:19px}
+.picker a span{font-size:11px;color:var(--muted);white-space:nowrap}
+.picker a.city{border-color:transparent;background:transparent;justify-content:center}
+.picker a.city b{font-family:var(--han);font-weight:600;font-size:17px;color:var(--cinnabar)}
+.picker a.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.picker a.on span{color:inherit;opacity:.75}
+.picker a.today{box-shadow:0 0 0 2px var(--cinnabar)}
+
+/* overview */
+.overview{padding:56px 0 0}
+.ov-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.kicker{color:var(--cinnabar);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}
+.ov-grid h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+.ov-grid p{color:var(--muted);margin:0}
+.howto{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:10px;font-size:15px}
+.howto li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
+.howto li i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:700}
+.stays{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.stays li{padding:14px 18px;border-bottom:1px solid var(--line);display:grid;gap:2px}
+.stays li:last-child{border-bottom:0}
+.stays .n{font-size:12px;font-weight:700;color:var(--jade);letter-spacing:.04em;text-transform:uppercase}
+.stays h3{font-size:20px}
+.stays p{margin:0;font-size:14px;color:var(--muted)}
+@media (max-width:860px){.ov-grid{grid-template-columns:1fr;gap:32px}}
+
+/* chapters */
+.chapter{padding:72px 0 0}
+.ch-hero{position:relative;border-radius:22px;overflow:hidden;min-height:min(52vw,400px);display:flex;align-items:flex-end;color:#fff;background:#223}
+.ch-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ch-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,22,0) 35%,rgba(10,16,22,.78) 100%)}
+.ch-hero .inner{position:relative;z-index:1;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:end;padding:28px 32px;width:100%}
+.ch-hero .han{font-family:var(--han);font-weight:600;font-size:clamp(64px,10vw,120px);line-height:.85;text-shadow:0 4px 30px rgba(0,0,0,.4)}
+.ch-hero .num{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin-bottom:6px}
+.ch-hero h2{font-size:clamp(26px,4vw,44px);text-shadow:0 2px 20px rgba(0,0,0,.35)}
+@media (max-width:620px){.ch-hero{border-radius:16px;min-height:260px}.ch-hero .inner{grid-template-columns:1fr;gap:4px;padding:20px}.ch-hero .han{font-size:56px}}
+.stayline{margin:18px 0 0;padding:10px 16px;border-left:3px solid var(--gold);background:var(--surface);border-radius:0 10px 10px 0;font-size:15px}
+
+/* day cards */
+.day{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:28px 30px 26px;display:grid;gap:20px;min-width:0}
+.day.is-today{border-color:var(--cinnabar);box-shadow:0 0 0 2px var(--cinnabar),var(--shadow)}
+.dh{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start}
+.dh .num{font-family:var(--display);font-size:52px;line-height:.9;min-width:64px;text-align:center}
+.dh .num small{display:block;font-family:var(--body);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.dh .date{font-size:14px;font-weight:700;color:var(--cinnabar)}
+.dh h3{font-size:clamp(24px,3vw,32px);margin:2px 0 6px}
+.dh p{margin:0;color:var(--muted);max-width:66ch}
+.todaytag{display:none;margin-left:8px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--cinnabar);color:#fff;padding:2px 8px;border-radius:20px;vertical-align:2px}
+.day.is-today .todaytag{display:inline-block}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.shots .ph img{aspect-ratio:16/10}
+
+.plan{list-style:none;margin:0;padding:0;display:grid}
+.plan > li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.plan .when{font-size:13px;font-weight:700;display:flex;gap:8px;align-items:flex-start;padding-top:3px;color:var(--c,var(--jade))}
+.plan .when::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,var(--jade));flex:none;margin-top:5px}
+.plan h4{font-family:var(--body);font-weight:700;font-size:17px;line-height:1.35}
+.plan h4 .zh{font-size:15px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.plan p{margin:3px 0 0;max-width:68ch}
+.plan p em{color:var(--muted)}
+.plan .rest{background:color-mix(in srgb,var(--sea) 14%,transparent);border-radius:12px;padding:12px 14px;margin:6px 0;border-top:0}
+.plan .rest + li{border-top:0}
+.t-do{--c:var(--jade)} .t-eat{--c:var(--cinnabar)} .t-drink{--c:#3C7F99} .t-watch{--c:var(--gold)} .t-shop{--c:var(--plum)} .t-tip{--c:var(--muted)}
+.go{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.go a,.go button{font:700 12.5px/1 var(--body);padding:7px 11px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;cursor:pointer}
+.go button{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.go a:hover{border-color:var(--jade)}
+
+.alt{background:color-mix(in srgb,var(--gold) 10%,var(--surface));border:1px dashed color-mix(in srgb,var(--gold) 60%,transparent);border-radius:14px;padding:16px 18px}
+.alt h4{font-size:19px;margin-bottom:8px}
+.alt ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.alt li{font-size:15px}
+.alt li b{display:block}
+.alt li .why{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.alt .go{margin-top:6px}
+.sleep{margin:0;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.sleep b{color:var(--ink)}
+@media (max-width:640px){
+  .day{padding:20px 16px 18px;border-radius:16px;gap:16px}
+  .dh{grid-template-columns:1fr;gap:4px}
+  .dh .num{display:flex;align-items:baseline;gap:6px;text-align:left;font-size:38px}
+  .dh .num small{display:inline;margin:0}
+  .plan > li{grid-template-columns:1fr;gap:4px}
+  .plan h4 .zh{display:block;margin:2px 0 0}
+  .shots{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px;scrollbar-width:none}
+  .shots::-webkit-scrollbar{display:none}
+  .shots .ph{flex:0 0 80%;scroll-snap-align:center}
+  .shots .ph:only-child{flex-basis:100%}
+}
+
+/* places */
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.areas a{font:700 13px/1 var(--body);padding:8px 12px;border-radius:20px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none}
+.area{background:var(--surface);border:1px solid var(--line);border-radius:18px;margin-bottom:14px;box-shadow:var(--shadow);scroll-margin-top:90px}
+.area summary{list-style:none;cursor:pointer;padding:16px 20px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.area summary::-webkit-details-marker{display:none}
+.area summary h3{font-size:22px;margin:0}
+.area summary span{color:var(--muted);font-size:14px}
+.area summary::after{content:"+";margin-left:auto;font:700 22px/1 var(--body);color:var(--muted)}
+.area[open] summary::after{content:"–"}
+.pl{list-style:none;margin:0;padding:0 20px 8px}
+.pl li{padding:12px 0;border-top:1px solid var(--line);min-width:0}
+.pl .pt{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--c);padding:2px 8px;border-radius:20px;margin-right:6px;vertical-align:2px}
+.pl b .zh{font-weight:400;color:var(--muted);margin-left:4px}
+.pl .tag{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:6px;white-space:nowrap}
+.pl .tag.bk{color:var(--gold)}
+.pl p{margin:4px 0 0;font-size:14.5px;color:var(--muted)}
+.t-stay{--c:#3C5A7F}
+/* guides */
+section.block{padding:80px 0 0}
+.sec-head{margin-bottom:24px}
+.sec-head h2{font-size:clamp(28px,4vw,42px)}
+.sec-head p{margin:6px 0 0;color:var(--muted);max-width:60ch}
+.guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px}
+.guides h3{font-size:23px;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--c)}
+.guides ul{list-style:none;margin:0;padding:0}
+.guides li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.guides li span{display:block;color:var(--muted);font-size:13.5px}
+.practical{display:grid;grid-template-columns:1fr 1fr;gap:36px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:32px;box-shadow:var(--shadow)}
+.practical h3{font-size:23px;margin-bottom:10px}
+.practical ol,.practical ul{margin:0;padding-left:20px}
+.practical li{margin-bottom:8px}
+@media (max-width:760px){.practical{grid-template-columns:1fr;padding:22px}}
+
+.closing{position:relative;margin-top:96px;min-height:360px;display:flex;align-items:center;color:#fff;overflow:hidden}
+.closing img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.closing::after{content:"";position:absolute;inset:0;background:rgba(10,16,22,.45)}
+.closing .wrap{position:relative;z-index:1;text-align:center}
+.closing h2{font-family:var(--han);font-weight:600;font-size:clamp(34px,5vw,58px)}
+.closing p{margin:12px auto 0;max-width:46ch;opacity:.9}
+
+footer{padding:40px 0 48px;color:var(--muted);font-size:14px}
+footer .top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--line)}
+footer details{margin-top:18px}
+footer summary{cursor:pointer;font-weight:700;color:var(--ink)}
+footer ol{columns:2;column-gap:40px;padding-left:20px;margin:14px 0 0;font-size:13px}
+footer ol li{break-inside:avoid;margin-bottom:6px;overflow-wrap:anywhere}
+@media (max-width:720px){footer ol{columns:1}}
+
+/* lightbox + driver card */
+dialog{border:0;padding:0}
+dialog.lb{background:transparent;max-width:min(96vw,1600px);max-height:94vh;color:#fff}
+dialog::backdrop{background:rgba(8,12,16,.9)}
+dialog.lb img{max-width:min(96vw,1600px);max-height:84vh;width:auto;height:auto;border-radius:8px;margin:0 auto}
+dialog.lb p{margin:10px 4px 0;font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+dialog.lb p span{opacity:.7;font-size:12px}
+.x{position:fixed;top:calc(env(safe-area-inset-top,0px) + 14px);right:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+dialog.drvcard{width:min(94vw,640px);background:#fff;color:#111;border-radius:20px;text-align:center;padding:36px 24px 28px}
+dialog.drvcard .x{background:#eee;color:#111}
+.drvcard .ask{font-size:15px;color:#555;margin:0 0 14px}
+.drvcard .big{font-family:var(--han);font-weight:600;font-size:clamp(40px,11vw,72px);line-height:1.2;margin:0;overflow-wrap:anywhere}
+.drvcard .en{margin:14px 0 0;font-size:15px;color:#555}
+.xhs{display:block;margin-top:4px;font-size:13.5px;font-weight:700;color:var(--jade)}
+.hero{background:linear-gradient(135deg,#1D3A4A 0%,#2F5D62 55%,#B3302A 130%);min-height:min(60svh,560px)}
+.hero::after{background:linear-gradient(180deg,rgba(10,16,22,0) 40%,rgba(10,16,22,.35) 100%)}
+.ch-hero{min-height:220px}
+.ch-hero.c1{background:linear-gradient(135deg,#1D3A4A,#4F8373)}
+.ch-hero.c2{background:linear-gradient(135deg,#7A3B1E,#C38F22)}
+.ch-hero.c3{background:linear-gradient(135deg,#2B2F4A,#8B6BB1)}
+.hearts{margin-left:6px;font-size:14px;letter-spacing:1px;white-space:nowrap}
+.drvcard .addr{margin:12px 0 0;font-family:var(--han);font-size:clamp(18px,4.5vw,24px);color:#222}
+.plan .t-stay{--c:#3C5A7F}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="dates">4 – 13 December 2026</p>
+    <h1>Taipei, Kaohsiung, Tainan</h1>
+    <p class="lede">Ten days built from your three Google Maps lists. Places with the most ❤️ come first.</p>
+    <div class="cta">
+      <a class="btn primary" id="todayBtn" href="#d1">Start with Day 1</a>
+      <a class="btn ghost" href="#places">All places by area</a>
+    </div>
+  </div>
+</header>
+
+<nav class="picker" aria-label="Days">
+  <div class="wrap" id="picker">
+    <a class="city" href="#taipei1" aria-label="Taipei, first stay"><b>北</b></a>
+    <a href="#d1"><b>1</b><span>Fri 4</span></a>
+    <a href="#d2"><b>2</b><span>Sat 5</span></a>
+    <a href="#d3"><b>3</b><span>Sun 6</span></a>
+    <a class="city" href="#south" aria-label="Kaohsiung and Tainan"><b>南</b></a>
+    <a href="#d4"><b>4</b><span>Mon 7</span></a>
+    <a href="#d5"><b>5</b><span>Tue 8</span></a>
+    <a href="#d6"><b>6</b><span>Wed 9</span></a>
+    <a class="city" href="#taipei2" aria-label="Taipei, second stay"><b>北</b></a>
+    <a href="#d7"><b>7</b><span>Thu 10</span></a>
+    <a href="#d8"><b>8</b><span>Fri 11</span></a>
+    <a href="#d9"><b>9</b><span>Sat 12</span></a>
+    <a href="#d10"><b>10</b><span>Sun 13</span></a>
+    <a class="city" href="#places" aria-label="Places by area"><b>地</b></a>
+  </div>
+</nav>
+
+<main>
+
+<section class="overview" id="overview">
+  <div class="wrap ov-grid">
+    <div>
+      <p class="kicker">The route</p>
+      <h2>Taipei → Kaohsiung (a day in Tainan) → Taipei</h2>
+      <ul class="howto">
+        <li><i>1</i><span>Tap a day at the top. During the trip, the red button jumps to today.</span></li>
+        <li><i>2</i><span>Every stop has <b>Google Maps</b> and <b>Apple Maps</b> buttons. <b>Show driver</b> puts the Chinese name and address on screen for a taxi.</span></li>
+        <li><i>3</i><span>❤️ is how many hearts the place got on your lists.</span></li>
+        <li><i>4</i><span>Opening hours were checked on Google Maps on 3 November 2026. Each day goes one way, without doubling back.</span></li>
+      </ul>
+    </div>
+    <ul class="stays" aria-label="Hotels">
+      <li><span class="n">4–7 Dec · Taipei, Zhongshan</span><h3>Parkview Taipei {{heart:Parkview Taipei}}</h3><p>Songjiang Nanjing MRT (green and orange lines), about 5 minutes' walk.</p>{{go:Parkview Taipei}}</li>
+      <li><span class="n">7–10 Dec · Kaohsiung</span><h3>JÒHŌ Hotel</h3><p>The hotel on your Kaohsiung list, so this plan assumes it. About 5 minutes' walk from Kaohsiung Main Station (MRT red line R11, trains to Tainan).</p>{{go:JÒHŌ Hotel}}</li>
+      <li><span class="n">10–13 Dec · Taipei, Nanjing East Road</span><h3>Les Suites Ching Cheng</h3><p>Nanjing Fuxing MRT (brown and green lines), 2 minutes' walk.</p>{{go:Les Suites Hotel Taipei Qingcheng|Les Suites Ching Cheng}}</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TAIPEI 1 -->
+<section class="chapter" id="taipei1">
+  <div class="wrap">
+    <div class="ch-hero c1"><div class="inner"><div class="han" aria-hidden="true">北</div><div><div class="num">Days 1–3</div><h2>Taipei: the west side, from Zhongshan</h2></div></div></div>
+    <p class="stayline"><b>Sleep:</b> Parkview Taipei · 4–7 December</p>
+
+    <article class="day" id="d1" data-date="2026-12-04">
+      <header class="dh"><div class="num"><small>Day</small>1</div><div><div class="date">Friday 4 December<span class="todaytag">Today</span></div><h3>Arrive, then Nanjing West Road</h3><p>Everything tonight is within 1.5 km of the hotel.</p></div></header>
+      <ol class="plan">
+        <li class="t-stay"><span class="when">Arrive</span><div><h4>Check in at Parkview Taipei</h4><p>From Taoyuan Airport: Airport MRT to Taipei Main (about 40 minutes), then a 10-minute taxi. A taxi straight from the airport takes about 45 minutes.</p>{{go:Parkview Taipei}}</div></li>
+        <li class="t-shop"><span class="when">Evening</span><div><h4>Eslite Spectrum Nanxi</h4><p>Books, stationery and design shops over several floors, open to 22:30 on Fridays. Next door: Norns, a gift shop, and Topologie bags.</p>{{go:Eslite Spectrum Nanxi}}</div></li>
+        <li class="t-shop"><span class="when">Then</span><div><h4>Zhongshan Metro Mall</h4><p>The underground mall running from Zhongshan station towards Shuanglian. Open to 22:00.</p>{{go:Zhongshan Metro Mall}}</div></li>
+        <li class="t-eat"><span class="when">Snack</span><div><h4>Shuanglian sweet rice balls</h4><p>Hot tangyuan and red bean soup since 1951, near Shuanglian station. Closes 21:00, so go before the night market.</p>{{go:雙連圓仔湯|Shuanglian Sweet Rice Ball}}</div></li>
+        <li class="t-eat"><span class="when">Dinner</span><div><h4>Ningxia Night Market</h4><p>A 10-minute walk west. Taxi back, about 8 minutes.</p>{{go:Ningxia Night Market}}</div></li>
+        <li class="t-eat"><span class="when">At the market</span><div><h4>Fang Jia chicken rice</h4><p>Opens 18:00, closed Mondays.</p>{{go:方家雞肉飯 寧夏|Fang Jia Chicken Rice}}</div></li>
+        <li class="t-eat"><span class="when">At the market</span><div><h4>Liu Yu Zi taro balls</h4><p>Fried taro balls with salted egg yolk. The queue moves fast.</p>{{go:劉芋仔 寧夏夜市|Liu Yu Zi taro balls}}</div></li>
+      </ol>
+      <p class="sleep"><span>Sleep</span><b>Parkview Taipei</b></p>
+    </article>
+
+    <article class="day" id="d2" data-date="2026-12-05">
+      <header class="dh"><div class="num"><small>Day</small>2</div><div><div class="date">Saturday 5 December<span class="todaytag">Today</span></div><h3>Soy milk, Snoopy, gacha and Ximending</h3><p>The day with the most hearts. It moves east to west: Shandao Temple, Taipei Main Station, then Ximending, then one green-line ride home.</p></div></header>
+      <ol class="plan">
+        <li class="t-eat"><span class="when">07:00</span><div><h4>Fu Hang Soy Milk</h4><p>Taxi to Shandao Temple MRT, about 8 minutes. The Saturday queue starts at 6:00, so expect 45–90 minutes. Order the thick flatbread with egg (厚餅夾蛋) and warm sweet or salty soy milk. Cash only. Closed Mondays.</p>{{go:Fu Hang Soy Milk}}</div></li>
+        <li class="t-shop"><span class="when">09:00</span><div><h4>7-ELEVEN Snoopy store (紹興)</h4><p>About 8 minutes' walk. Open 24 hours.</p>{{go:7-ELEVEN 紹興門市 (SNOOPY主題商店)|7-ELEVEN Snoopy store}}</div></li>
+        <li class="t-drink rest"><span class="when">10:00</span><div><h4>Coffee at Simple Kaffa, Huashan 1914</h4><p>5 minutes' walk. The café opens at 10:00. Walk around the old winery buildings; the shops inside open at 11:00.</p>{{go:Simple Kaffa Huashan Flagship Store|Simple Kaffa Huashan}}</div></li>
+        <li class="t-shop"><span class="when">11:00</span><div><h4>Taipei City Mall</h4><p>20 minutes' walk, or MRT Shandao Temple to Taipei Main, one stop. The underground mall opens at 11:00: anime, figures and the "many kawaii" shops from your list.</p>{{go:Taipei City Mall}}</div></li>
+        <li class="t-shop"><span class="when">12:15</span><div><h4>大旺小舖</h4><p>Gacha and miniatures in a basement on Huayin Street, behind the station. Opens 12:00 on Saturdays.</p>{{go:大旺小舖}}</div></li>
+        <li class="t-eat"><span class="when">Lunch</span><div><h4>Fu Yuan pepper buns, Huayin Street</h4><p>A few doors along: pork pepper buns baked in a clay oven. Saturday 12:00–18:00, closed Sunday and Monday.</p>{{go:福元胡椒餅 華陰街|Fu Yuan pepper buns}}</div></li>
+        <li class="t-shop"><span class="when">13:15</span><div><h4>7-ELEVEN Sumikko Gurashi store (塔城)</h4><p>10 minutes' walk west, on the way to Ximending. Open 24 hours.</p>{{go:7-ELEVEN 塔城門市 (角落小夥伴主題商店)|7-ELEVEN Sumikko Gurashi store}}</div></li>
+        <li class="t-shop"><span class="when">14:00</span><div><h4>鼎隆百貨 (Ding Long)</h4><p>15 minutes' walk south, or MRT Beimen to Ximen. Shoes; it closes at 18:00, so it comes first.</p>{{go:鼎隆百貨|Ding Long}}</div></li>
+        <li class="t-shop"><span class="when">15:00</span><div><h4>Wan Nian Building</h4><p>Toys, figures and sneakers stacked on several floors. Open to 22:00.</p>{{go:Wan Nian Building}}</div></li>
+        <li class="t-eat"><span class="when">Snack</span><div><h4>Ay-Chung Flour-Rice Noodle</h4><p>Standing-only bowls of oyster and intestine mee sua; ask for no coriander (不要香菜) if needed.</p>{{go:Ay-Chung Flour-Rice Noodle}}</div></li>
+        <li class="t-drink"><span class="when">Drink</span><div><h4>Star fruit ice, Ximending</h4><p>Pickled star fruit juice with shaved ice, from 13:30.</p>{{go:成都楊桃冰 西門|Star Fruits Ice}}</div></li>
+        <li class="t-eat"><span class="when">Dinner</span><div><h4>Tian Tian Li</h4><p>Braised pork rice with a fried egg, oyster omelette. Closed Mondays. Home: green line Ximen to Songjiang Nanjing, no change.</p>{{go:天天利美食坊 西門町|Tian Tian Li}}</div></li>
+      </ol>
+      <aside class="alt"><h4>Nearby &amp; plan B</h4><ul>
+        <li><span class="why">Fu Hang queue too long</span><b>Lao Shan Dong Homemade Noodles</b>On your list, in Ximending, for an early lunch instead. Opens 10:30.{{go:Lao Shandong Homemade Noodles|Lao Shan Dong Homemade Noodles}}</li>
+        <li><span class="why">More Ximending food</span><b>Lung Tu Shaved Ice</b>The mango shaved ice from your Kaohsiung list is actually in Taipei, 15 minutes' walk south of Ximending. Mango is out of season in December. Closed Tue–Wed.{{go:Lung Tu Shaved Ice Specialist|Lung Tu Shaved Ice}}</li>
+      </ul></aside>
+      <p class="sleep"><span>Sleep</span><b>Parkview Taipei</b></p>
+    </article>
+
+    <article class="day" id="d3" data-date="2026-12-06">
+      <header class="dh"><div class="num"><small>Day</small>3</div><div><div class="date">Sunday 6 December<span class="todaytag">Today</span></div><h3>A slow morning, Dadaocheng, then Shilin</h3><p>An early night: tomorrow's train leaves at about 6:20. Pack before Shilin.</p></div></header>
+      <ol class="plan">
+        <li class="t-drink"><span class="when">10:00</span><div><h4>kikumo</h4><p>Coffee and toast, 5 minutes' walk from the hotel. Opens 10:00 on Sundays.</p>{{go:kikumo}}</div></li>
+        <li class="t-eat"><span class="when">11:30</span><div><h4>A Cheng Goose</h4><p>Smoked goose and goose-oil rice, 5 minutes away. Go at opening (11:20) to skip the queue.</p>{{go:A Cheng Goose}}</div></li>
+        <li class="t-shop"><span class="when">12:45</span><div><h4>Rikka Stationery</h4><p>Taxi 8 minutes west. Planners, collage stationery and Japanese whetstones. Sunday 12:00–19:00, closed Tuesday.</p>{{go:立夏手帳生活 Rikka Stationery 手帳/拼貼文具/日本天然砥石磨刀石|Rikka Stationery}}</div></li>
+        <li class="t-shop"><span class="when">13:45</span><div><h4>A Design &amp; Life Project</h4><p>10 minutes' walk south through Dadaocheng's old shophouses. Sunday 10:30–18:30.</p>{{go:A Design & Life Project}}</div></li>
+        <li class="t-eat"><span class="when">15:30</span><div><h4>Hot-Star fried chicken, Shilin</h4><p>MRT from Beimen (green line) to Zhongshan, then the red line to Jiantan, about 25 minutes. Hot-Star opens 15:30: the XXL chicken cutlet, ask for 不辣 (not spicy).</p>{{go:Hot-Star}}</div></li>
+        <li class="t-eat"><span class="when">16:00</span><div><h4>Shilin Night Market</h4><p>Opens at 16:00, so you're there before the crowds. Back to Songjiang Nanjing by MRT, about 25 minutes.</p>{{go:士林夜市|Shilin Night Market}}</div></li>
+        <li class="t-shop"><span class="when">Evening</span><div><h4>Crunchoco at 樂家康 supermarket</h4><p>Open 24 hours, a 10-minute walk from the hotel. Your list says to find Crunchoco here or at the PX Mart on Songjiang Road.</p>{{go:樂家康超市 台北錦州店|樂家康 supermarket}}</div></li>
+      </ol>
+      <aside class="alt"><h4>Nearby &amp; plan B</h4><ul>
+        <li><span class="why">No Crunchoco at 樂家康</span><b>PX MART Zhongshan Songjiang</b>Open 07:00–23:00, 5 minutes further.{{go:PX MART Zhongshan Songjiang}}</li>
+        <li><span class="why">Rain</span><b>Skip Dadaocheng</b>Stay in Nanxi and Zhongshan Metro Mall until Hot-Star opens.</li>
+      </ul></aside>
+      <p class="sleep"><span>Sleep</span><b>Parkview Taipei</b></p>
+    </article>
+  </div>
+</section>
+
+<!-- SOUTH -->
+<section class="chapter" id="south">
+  <div class="wrap">
+    <div class="ch-hero c2"><div class="inner"><div class="han" aria-hidden="true">南</div><div><div class="num">Days 4–6</div><h2>Kaohsiung, and a day in Tainan</h2></div></div></div>
+    <p class="stayline"><b>Sleep:</b> JÒHŌ Hotel, Kaohsiung · 7–10 December</p>
+
+    <article class="day" id="d4" data-date="2026-12-07">
+      <header class="dh"><div class="num"><small>Day</small>4</div><div><div class="date">Monday 7 December<span class="todaytag">Today</span></div><h3>The Sanrio train, then the Snoopy store</h3><p>Guaishou Chi Tea and Ruifeng Night Market are closed on Mondays, so today stays in central Kaohsiung.</p></div></header>
+      <ol class="plan">
+        <li class="t-tip"><span class="when">06:00</span><div><h4>Sanrio train from Taipei Main Station</h4><p>Taxi from the hotel, about 10 minutes. The 2025 timetable had the west-coast Sanrio train leaving Taipei at 6:22; use the time on your ticket. It runs Friday to Monday only, so Monday works. Buy breakfast at the station 7-Eleven or eat the train's Sanrio meal.</p>{{go:台北車站|Taipei Main Station}}</div></li>
+        <li class="t-stay"><span class="when">Midday</span><div><h4>Drop the bags at JÒHŌ Hotel</h4><p>About 5 minutes' walk from Kaohsiung Main Station. If the train ends at Xinzuoying, take the MRT red line from Zuoying to Kaohsiung Main, 5 stops.</p>{{go:JÒHŌ Hotel}}</div></li>
+        <li class="t-shop"><span class="when">14:00</span><div><h4>Hanshin Arena Shopping Plaza</h4><p>MRT red line Kaohsiung Main to Kaohsiung Arena, 3 stops. The Snoopy store is inside. Open 11:00–22:30.</p>{{go:Hanshin Arena Shopping Plaza}}</div></li>
+        <li class="t-do"><span class="when">17:30</span><div><h4>Dome of Light, Formosa Boulevard</h4><p>Back south on the red line to Formosa Boulevard. The glass dome over the station concourse. Free, open 6:00 to midnight.</p>{{go:Dome of Light}}</div></li>
+        <li class="t-eat"><span class="when">Dinner</span><div><h4>Liuhe Night Market</h4><p>One block from the station: papaya milk and grilled seafood. Walk back to the hotel, about 10 minutes.</p>{{go:六合夜市|Liuhe Night Market}}</div></li>
+      </ol>
+      <p class="sleep"><span>Sleep</span><b>JÒHŌ Hotel</b></p>
+    </article>
+
+    <article class="day" id="d5" data-date="2026-12-08">
+      <header class="dh"><div class="num"><small>Day</small>5</div><div><div class="date">Tuesday 8 December<span class="todaytag">Today</span></div><h3>A day in Tainan</h3><p>Tuesday, because Hayashi Department Store closes on Wednesdays and the Kaohsiung harbour shops close on Tuesdays. Tainan's old centre runs east to west, then a taxi out to Anping.</p></div></header>
+      <ol class="plan">
+        <li class="t-tip"><span class="when">07:30</span><div><h4>Train, Kaohsiung → Tainan</h4><p>Taiwan Railway from Kaohsiung Main Station, about 35 minutes on a Tze-Chiang express, 60 on a local. Tap in with an EasyCard.</p>{{go:高雄車站|Kaohsiung Main Station}}</div></li>
+        <li class="t-eat"><span class="when">08:15</span><div><h4>Fu Sheng Hao wa gui</h4><p>Taxi 5 minutes from Tainan Station. Steamed rice pudding with pork and egg yolk. Opens 07:00, closed Thursdays.</p>{{go:富盛號碗粿|Fu Sheng Hao}}</div></li>
+        <li class="t-do"><span class="when">09:00</span><div><h4>Chihkan Tower</h4><p>2 minutes' walk. The 17th-century Dutch fort. Opens 8:30.</p>{{go:赤崁樓|Chihkan Tower}}</div></li>
+        <li class="t-do"><span class="when">10:00</span><div><h4>Confucius Temple</h4><p>Taxi 5 minutes, or 15 minutes' walk south. Taiwan's first Confucian temple. 8:30–17:00.</p>{{go:臺南孔子廟|Tainan Confucius Temple}}</div></li>
+        <li class="t-shop"><span class="when">11:00</span><div><h4>Hayashi Department Store</h4><p>5 minutes' walk. The 1932 Japanese-era department store, now Tainan-made gifts, and a rooftop shrine. Opens 11:00.</p>{{go:林百貨|Hayashi Department Store}}</div></li>
+        <li class="t-eat"><span class="when">12:00</span><div><h4>Du Hsiao Yueh danzai noodles</h4><p>Across the road: small bowls of shrimp-and-pork noodles, so you can eat two.</p>{{go:度小月擔仔麵 原始店|Du Hsiao Yueh}}</div></li>
+        <li class="t-shop"><span class="when">12:45</span><div><h4>Dynasty Embroidered Shoes</h4><p>The one place on your Tainan list. Handmade embroidered shoes. Opens 12:30.</p>{{go:年綉花鞋 Dynasty Embroidered Shoes|Dynasty Embroidered Shoes}}</div></li>
+        <li class="t-do"><span class="when">13:30</span><div><h4>Shennong Street</h4><p>10 minutes' walk north. Old shophouses with lanterns, small cafés and shops.</p>{{go:神農街|Shennong Street}}</div></li>
+        <li class="t-eat"><span class="when">14:30</span><div><h4>Chou's Shrimp Rolls</h4><p>Taxi 10 minutes west, on the way to Anping. Fried shrimp rolls.</p>{{go:周氏蝦捲 安平|Chou's Shrimp Rolls}}</div></li>
+        <li class="t-do"><span class="when">15:15</span><div><h4>Anping Fort</h4><p>The fort and the old street around it. Last entry before 17:10.</p>{{go:安平古堡|Anping Fort}}</div></li>
+        <li class="t-eat"><span class="when">Snack</span><div><h4>Tongji Anping Bean Jelly</h4><p>Douhua with peanuts or lemon, by the fort.</p>{{go:同記安平豆花|Tongji Anping Bean Jelly}}</div></li>
+        <li class="t-tip"><span class="when">17:00</span><div><h4>Back to Kaohsiung</h4><p>Taxi to Tainan Station (about 20 minutes), then the train to Kaohsiung Main.</p>{{go:臺南車站|Tainan Station}}</div></li>
+      </ol>
+      <aside class="alt"><h4>Nearby &amp; plan B</h4><ul>
+        <li><span class="why">Energy left</span><b>Ruifeng Night Market</b>Open tonight (closed Mondays and Wednesdays). MRT red line from Kaohsiung Main to Kaohsiung Arena, next to the Snoopy store.{{go:Ruifeng Night Market}}</li>
+      </ul></aside>
+      <p class="sleep"><span>Sleep</span><b>JÒHŌ Hotel</b></p>
+    </article>
+
+    <article class="day" id="d6" data-date="2026-12-09">
+      <header class="dh"><div class="num"><small>Day</small>6</div><div><div class="date">Wednesday 9 December<span class="todaytag">Today</span></div><h3>Pier2, the harbour and Cijin</h3><p>All four Kaohsiung hearts are open today. The day heads west to the harbour and ends on the island.</p></div></header>
+      <ol class="plan">
+        <li class="t-eat"><span class="when">08:30</span><div><h4>Xing Long Ju</h4><p>Taxi 5 minutes. Juicy soup buns and soy milk. 04:30–11:30, closed Mondays and Tuesdays.</p>{{go:Xing Long Ju}}</div></li>
+        <li class="t-do"><span class="when">09:30</span><div><h4>Sunfong Temple</h4><p>5 minutes' walk.</p>{{go:Sunfong Temple}}</div></li>
+        <li class="t-eat"><span class="when">10:30</span><div><h4>Horli Baking</h4><p>Taxi 10 minutes west. Pull-apart bread baked and sold inside an old train carriage. Opens 10:30.</p>{{go:厚里 Horli Baking·手撕包專賣店 (火車內)|Horli Baking}}</div></li>
+        <li class="t-do"><span class="when">11:15</span><div><h4>The Pier2 Art Center</h4><p>5 minutes' walk. Warehouses turned into galleries and shops along the harbour. 10:00–18:00.</p>{{go:The Pier2 Art Center}}</div></li>
+        <li class="t-eat"><span class="when">12:30</span><div><h4>Duck Zhen</h4><p>10 minutes' walk into Yancheng. Duck rice and duck noodles; the queue moves fast. Closed Tuesdays.</p>{{go:Duck Zhen}}</div></li>
+        <li class="t-drink"><span class="when">13:30</span><div><h4>Guaishou Chi Tea</h4><p>5 minutes' walk. Wednesday–Sunday 13:00–19:00.</p>{{go:Guaishou Chi Tea}}</div></li>
+        <li class="t-tip"><span class="when">14:30</span><div><h4>Ferry, Gushan → Cijin</h4><p>Taxi 5 minutes to the Gushan ferry pier. The ferry takes about 10 minutes and runs every few minutes. Tap in with an EasyCard.</p>{{go:鼓山輪渡站|Gushan Ferry Pier}}</div></li>
+        <li class="t-do"><span class="when">15:00</span><div><h4>Cijin Old Street</h4><p>Seafood stalls, the beach and the lighthouse. Stay for sunset, around 17:15 in December.</p>{{go:Cijin Old Street}}</div></li>
+        <li class="t-eat"><span class="when">Dinner</span><div><h4>萬三小吃部</h4><p>Pick the seafood and how it's cooked. Closes 20:30. Ferry back, then a taxi to the hotel, about 15 minutes.</p>{{go:萬三小吃部 旗津|萬三 seafood}}</div></li>
+      </ol>
+      <p class="sleep"><span>Sleep</span><b>JÒHŌ Hotel</b></p>
+    </article>
+  </div>
+</section>
+
+<!-- TAIPEI 2 -->
+<section class="chapter" id="taipei2">
+  <div class="wrap">
+    <div class="ch-hero c3"><div class="inner"><div class="han" aria-hidden="true">北</div><div><div class="num">Days 7–10</div><h2>Taipei: the east side, from Nanjing East Road</h2></div></div></div>
+    <p class="stayline"><b>Sleep:</b> Les Suites Ching Cheng · 10–13 December</p>
+
+    <article class="day" id="d7" data-date="2026-12-10">
+      <header class="dh"><div class="num"><small>Day</small>7</div><div><div class="date">Thursday 10 December<span class="todaytag">Today</span></div><h3>High-speed rail back, then around the hotel</h3><p>The Sanrio train doesn't run on Thursdays, so take the high-speed rail. Everything this evening is within 600 m of the hotel.</p></div></header>
+      <ol class="plan">
+        <li class="t-tip"><span class="when">10:30</span><div><h4>HSR Zuoying → Taipei</h4><p>MRT red line from Kaohsiung Main to Zuoying, about 15 minutes. The HSR takes about 1 hour 35 minutes nonstop. Tickets open 28 days ahead.</p>{{go:高鐵左營站|HSR Zuoying}}</div></li>
+        <li class="t-stay"><span class="when">13:30</span><div><h4>Check in at Les Suites Ching Cheng</h4><p>From Taipei Main: taxi 15 minutes, or MRT blue line to Zhongxiao Fuxing, then brown line one stop to Nanjing Fuxing.</p>{{go:Les Suites Hotel Taipei Qingcheng|Les Suites Ching Cheng}}</div></li>
+        <li class="t-eat"><span class="when">Lunch</span><div><h4>Lin Dong Fang Beef Noodles</h4><p>8 minutes' walk. Clear-broth beef noodles. Open 11:00 to 3:00.</p>{{go:Lin Dong Fang Beef Noodles}}</div></li>
+        <li class="t-shop"><span class="when">15:00</span><div><h4>7-ELEVEN Kanahei store (威克)</h4><p>3 minutes from the hotel. Open 24 hours.</p>{{go:7-ELEVEN 威克門市 (卡娜赫拉主題商店)|7-ELEVEN Kanahei store}}</div></li>
+        <li class="t-shop"><span class="when">15:30</span><div><h4>Breeze NanJing</h4><p>5 minutes' walk. Your note: the Nishimatsuya (西松屋) baby store.</p>{{go:Breeze NanJing}}</div></li>
+        <li class="t-eat"><span class="when">Dinner</span><div><h4>蚵之鄉 oyster vermicelli</h4><p>Taxi 5 minutes, or 15 minutes' walk west. Your note: fried vermicelli with oyster and egg. Dinner from 17:00.</p>{{go:蚵之鄉 松江南京伊通|蚵之鄉}}</div></li>
+      </ol>
+      <p class="sleep"><span>Sleep</span><b>Les Suites Ching Cheng</b></p>
+    </article>
+
+    <article class="day" id="d8" data-date="2026-12-11">
+      <header class="dh"><div class="num"><small>Day</small>8</div><div><div class="date">Friday 11 December<span class="todaytag">Today</span></div><h3>Songshan, then the East District alleys</h3><p>The street-wear shops open at 13:30–14:00, so the morning goes to Songshan first. Then west, closer to the hotel.</p></div></header>
+      <ol class="plan">
+        <li class="t-eat"><span class="when">08:30</span><div><h4>Zhen Fang Brunch</h4><p>Taxi 10 minutes. Charcoal-grilled toast sandwiches and milk tea. 06:30–13:30.</p>{{go:Zhen Fang Brunch}}</div></li>
+        <li class="t-do"><span class="when">09:30</span><div><h4>Songshan Cultural and Creative Park</h4><p>5 minutes' walk. A 1930s tobacco factory with exhibitions and a pond. Grounds open 8:00.</p>{{go:Songshan Cultural and Creative Park}}</div></li>
+        <li class="t-shop"><span class="when">10:00</span><div><h4>Design Pin</h4><p>Taiwanese design goods inside the park. 10:00–18:00.</p>{{go:Design Pin}}</div></li>
+        <li class="t-shop"><span class="when">11:00</span><div><h4>Eslite Spectrum Songyan</h4><p>Next to the park. Opens 11:00.</p>{{go:Eslite Spectrum Songyan}}</div></li>
+        <li class="t-eat"><span class="when">12:30</span><div><h4>ICHIRAN Taipei</h4><p>Taxi 5 minutes, or 15 minutes' walk south. Tonkotsu ramen in solo booths. Open all day on Fridays.</p>{{go:ICHIRAN Taipei}}</div></li>
+        <li class="t-shop"><span class="when">14:00</span><div><h4>Stüssy Taipei</h4><p>MRT blue line, Taipei City Hall to Zhongxiao Dunhua, 2 stops. Opens 13:30.</p>{{go:Stüssy Taipei}}</div></li>
+        <li class="t-shop"><span class="when">Then</span><div><h4>INVINCIBLE TPE</h4><p>A few minutes' walk west in the same alleys. Opens 14:00. JUICE is next door.</p>{{go:INVINCIBLE TPE}}</div></li>
+        <li class="t-shop"><span class="when">Then</span><div><h4>Carhartt WIP Store Taipei</h4><p>A few minutes further west. Opens 14:00.</p>{{go:Carhartt WIP Store Taipei}}</div></li>
+        <li class="t-eat"><span class="when">Snack</span><div><h4>Crispy Milk Donuts</h4><p>Around the corner. I'm donut? on Dunhua South Road is the other donut option.</p>{{go:Crispy Milk Donut|Crispy Milk Donuts}}</div></li>
+        <li class="t-eat"><span class="when">Dinner</span><div><h4>Shin Yeh Taiwanese Cuisine, Zhongxiao</h4><p>Classic Taiwanese dishes, dinner from 17:00; book ahead for Friday. Home: 10 minutes by taxi.</p>{{go:Shin Yeh Taiwanese Cuisine Zhongxiao Branch|Shin Yeh, Zhongxiao}}</div></li>
+      </ol>
+      <aside class="alt"><h4>Nearby &amp; plan B</h4><ul>
+        <li><span class="why">Ramen instead</span><b>Tsukemen Gonokami Seisakusho</b>Next to Songshan park, prawn tsukemen. 11:30–15:00.{{go:Tsukemen Gonokami Seisakusho Taipei}}</li>
+        <li><span class="why">Quick East District dinner</span><b>Tianjin Scallion Pancake</b>Closes 20:00.{{go:Tianjin Scallion Pancake}}</li>
+      </ul></aside>
+      <p class="sleep"><span>Sleep</span><b>Les Suites Ching Cheng</b></p>
+    </article>
+
+    <article class="day" id="d9" data-date="2026-12-12">
+      <header class="dh"><div class="num"><small>Day</small>9</div><div><div class="date">Saturday 12 December<span class="todaytag">Today</span></div><h3>Jade market, Yongkang Street, Linjiang</h3><p>The jade market only opens at weekends, so it gets Saturday. Brunch closes at 14:00, so it comes first.</p></div></header>
+      <ol class="plan">
+        <li class="t-eat"><span class="when">08:30</span><div><h4>Soft Power, Da'an</h4><p>Taxi 12 minutes. Brunch, 08:30–14:00.</p>{{go:軟食力 Soft power 大安店|Soft Power}}</div></li>
+        <li class="t-shop"><span class="when">10:00</span><div><h4>Jianguo Holiday Jade Market</h4><p>Taxi 6 minutes north. Hundreds of jade stalls under the Jianguo overpass, with the flower market next door. Saturday and Sunday 09:00–18:00; stalls thin out after lunch.</p>{{go:Jianguo Holiday Jade Market}}</div></li>
+        <li class="t-eat"><span class="when">12:00</span><div><h4>Yongkang Beef Noodles</h4><p>Taxi 6 minutes to Yongkang Street. Braised beef noodles. Din Tai Fung Xinsheng is 5 minutes away if you'd rather have dumplings (expect a Saturday queue).</p>{{go:永康牛肉麵|Yongkang Beef Noodles}}</div></li>
+        <li class="t-eat"><span class="when">Snack</span><div><h4>Tian Jin Onion Pancake</h4><p>The scallion-pancake stall on Yongkang Street. Ask for egg and cheese.</p>{{go:天津蔥抓餅 永康街|Tian Jin Onion Pancake}}</div></li>
+        <li class="t-shop"><span class="when">13:00</span><div><h4>Sweedom</h4><p>Your note: coffee nougat.</p>{{go:Sweedom}}</div></li>
+        <li class="t-shop"><span class="when">Then</span><div><h4>L'Atelier Lotus</h4><p>Your note: nougat crackers for souvenirs.</p>{{go:L'Atelier Lotus}}</div></li>
+        <li class="t-shop"><span class="when">Then</span><div><h4>Jia Vin Bakery and LAI HAO</h4><p>Coffee nougat crackers at Jia Vin; Taiwanese gifts at LAI HAO, both a few minutes away.</p>{{go:Jia Vin Bakery}}</div></li>
+        <li class="t-drink rest"><span class="when">15:00</span><div><h4>Rest at the hotel</h4><p>MRT from Dongmen: red line to Daan, then brown line to Nanjing Fuxing, about 20 minutes.</p>{{go:Les Suites Hotel Taipei Qingcheng|Les Suites Ching Cheng}}</div></li>
+        <li class="t-eat"><span class="when">18:00</span><div><h4>食堂 平浪 Peacewave</h4><p>Taxi 15 minutes. Bistro, from 17:00; book ahead for Saturday.</p>{{go:食堂 平浪PEACEWAVE|Peacewave}}</div></li>
+        <li class="t-eat"><span class="when">19:30</span><div><h4>Linjiang Night Market</h4><p>5 minutes' walk. Snacks and dessert. Taxi home, about 15 minutes.</p>{{go:Linjiang Night Market}}</div></li>
+      </ol>
+      <aside class="alt"><h4>Nearby &amp; plan B</h4><ul>
+        <li><span class="why">Dumplings instead</span><b>Din Tai Fung Xinsheng</b>From 10:30 at weekends.{{go:Din Tai Fung Xinsheng Branch|Din Tai Fung Xinsheng}}</li>
+        <li><span class="why">More souvenirs</span><b>LAI HAO</b>09:30–21:30.{{go:LAI HAO}}</li>
+      </ul></aside>
+      <p class="sleep"><span>Sleep</span><b>Les Suites Ching Cheng</b></p>
+    </article>
+
+    <article class="day" id="d10" data-date="2026-12-13">
+      <header class="dh"><div class="num"><small>Day</small>10</div><div><div class="date">Sunday 13 December<span class="todaytag">Today</span></div><h3>Last morning and home</h3><p>No flight time yet, so this morning stays near the hotel.</p></div></header>
+      <ol class="plan">
+        <li class="t-shop"><span class="when">Morning</span><div><h4>Last shopping on Nanjing East Road</h4><p>Breeze NanJing opens 11:00; the Kanahei 7-Eleven is open all night.</p>{{go:Breeze NanJing}}</div></li>
+        <li class="t-tip"><span class="when">Leave</span><div><h4>To Taoyuan Airport</h4><p>Taxi from the hotel, about 45 minutes. Or the Airport MRT from Taipei Main, about 40 minutes.</p></div></li>
+      </ol>
+    </article>
+  </div>
+</section>
+
+<section class="block" id="places">
+  <div class="wrap">
+    <div class="sec-head"><h2>Places by area</h2></div>
+    {{places}}
+  </div>
+</section>
+
+<section class="block" id="left">
+  <div class="wrap">
+    <div class="practical">
+      <div>
+        <h3>Left out</h3>
+        <ul>
+          <li>Aiyabungu ❤️: its pin is in Changhua, about 150 km south of Taipei.</li>
+          <li>Too far for this trip: Mitsui Outlet Park (Linkou), Gloria Outlets (Taoyuan), Miramar (Dazhi), Eslite Xindian.</li>
+          <li>Pinned outside Taipei: Liu Shandong Beef Noodle (Nantou), 台客大食館 (Taichung).</li>
+          <li>BFF (BAO Fast Foods) is permanently closed.</li>
+          <li>Other places without hearts are under Places by area as backups.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Book early</h3>
+        <ol>
+          <li>Sanrio train, Taipei → Kaohsiung, Monday 7 December: check the departure time and which Kaohsiung station it stops at</li>
+          <li>HSR Zuoying → Taipei, Thursday 10 December: tickets open 28 days ahead</li>
+          <li>Shin Yeh Zhongxiao, Friday 11 December dinner</li>
+          <li>Peacewave, Saturday 12 December dinner</li>
+        </ol>
+        <h3 style="margin-top:20px">Good to know</h3>
+        <ul>
+          <li>An EasyCard covers the MRT, trains to Tainan, the Cijin ferry and 7-Eleven.</li>
+          <li>Fu Hang and many night-market stalls take cash only.</li>
+          <li>December is cool: about 15–20 °C in Taipei, 20–25 °C in Kaohsiung.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <span>Family itinerary for 4–13 December 2026.</span>
+      <span>Opening hours from Google Maps, checked 3 November 2026. Check again on the day.</span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="drvcard" id="drv" aria-label="Show this to your driver">
+  <button type="button" class="x" aria-label="Close" id="drvx">×</button>
+  <p class="ask">司機您好，請載我們到：</p>
+  <p class="big" id="drvzh"></p>
+  <p class="addr" id="drvaddr"></p>
+  <p class="en" id="drven"></p>
+</dialog>
+
+<script>
+(function(){
+  // Today: highlight the matching day during the trip and point the hero button at it
+  var pad=function(n){return(n<10?'0':'')+n};
+  var d=new Date(),iso=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  var today=document.querySelector('.day[data-date="'+iso+'"]');
+  if(today){
+    today.classList.add('is-today');
+    var btn=document.getElementById('todayBtn');
+    btn.href='#'+today.id;btn.textContent='Go to today · Day '+today.id.slice(1);
+    var pill=document.querySelector('#picker a[href="#'+today.id+'"]');
+    if(pill)pill.classList.add('today');
+  }
+
+  // Day picker: mark the day on screen and keep its pill in view
+  var pills={};
+  document.querySelectorAll('#picker a').forEach(function(a){pills[a.getAttribute('href').slice(1)]=a});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting)return;
+        var p=pills[e.target.id];if(!p)return;
+        document.querySelectorAll('#picker a.on').forEach(function(x){x.classList.remove('on')});
+        p.classList.add('on');
+        var bar=p.parentNode,l=p.offsetLeft-bar.clientWidth/2+p.clientWidth/2;
+        bar.scrollTo({left:l,behavior:'smooth'});
+      });
+    },{rootMargin:'-30% 0px -60% 0px'});
+    document.querySelectorAll('.day').forEach(function(el){io.observe(el)});
+  }
+
+  // Show-the-driver card
+  var drv=document.getElementById('drv');
+  document.querySelectorAll('.drv').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.getElementById('drvzh').textContent=b.dataset.zh;
+      document.getElementById('drven').textContent=b.dataset.en;document.getElementById('drvaddr').textContent=b.dataset.addr;
+      if(drv.showModal)drv.showModal();else drv.setAttribute('open','');
+    });
+  });
+  document.getElementById('drvx').addEventListener('click',function(){drv.close()});
+  drv.addEventListener('click',function(e){if(e.target===drv)drv.close()});
+})();
+
+// Area chips open their block before the jump; a #a-… link on load does the same.
+function openArea(id){var d=document.getElementById(id);if(d&&d.tagName==='DETAILS')d.open=true}
+document.querySelectorAll('.areas a').forEach(function(a){a.addEventListener('click',function(){openArea(a.getAttribute('href').slice(1))})});
+if(location.hash)openArea(location.hash.slice(1));
+</script>
+</body>
+</html>
