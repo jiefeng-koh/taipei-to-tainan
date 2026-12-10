@@ -238,5 +238,15 @@
   "name": "Taipei 101 Observatory",
   "lat": 25.0336752,
   "lng": 121.5648831
+ },
+ {
+  "name": "遠東Garden City (SOGO大巨蛋)",
+  "lat": 25.0421,
+  "lng": 121.5584
+ },
+ {
+  "name": "萬家福 三民店",
+  "lat": 25.0617,
+  "lng": 121.5637
  }
 ]
